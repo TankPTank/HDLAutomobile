@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<div th:fragment="header">
+    <header class="navbar">
+		<a th:href="@{/}" class="logo logo-link">
+		    <img th:src="@{/images/HDL9.png}" alt="">
+		    <span class="logo-text">HDL Automobile Exporters</span>
+		</a>
+
+        <nav class="menu">
+            <a th:href="@{/}">Home</a>
+            <a th:href="@{/about}">About</a>
+            <a th:href="@{/products}">Products</a>
+            <a th:href="@{/contact}">Contact</a>
+        </nav>
+    </header>
+</div>
+
+</body>
+</html>

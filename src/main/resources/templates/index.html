@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>HDL Automobile Exporters</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<!-- HEADER -->
+<div th:replace="fragments/header :: header"></div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>HDL Automobile Exporters</h1>
+        <p>
+            Trusted Global Exporters of Cars & Motorcycles.  
+            Delivering quality automobiles worldwide with reliability and transparency.
+        </p>
+		<a th:href="@{/products}" class="btn btn-primary view-products-btn">
+		    View Our Products
+		</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+    <h2>Who We Are</h2>
+    <p>
+        HDL Automobile Exporters is a leading automobile export company specializing
+        in global supply of cars, bikes, and commercial vehicles.
+        We ensure safe logistics, competitive pricing, and worldwide delivery.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <div class="service-box">
+        🛺 <h3>Auto Rickshaw Exports</h3>
+        <p>New & used cars exported to multiple countries.</p>
+    </div>
+
+    <div class="service-box">
+        🏍 <h3>Bike Exports</h3>
+        <p>Premium motorcycles with full documentation.</p>
+    </div>
+
+    <div class="service-box">
+        🌍 <h3>Worldwide Shipping</h3>
+        <p>Secure logistics and fast global delivery.</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div th:replace="fragments/footer :: footer"></div>
+
+</body>
+</html>
